@@ -1,10 +1,53 @@
 h1 {
     font-family: 'Times New Roman', 'Arial Narrow', Arial, serif;
-    margin-left: 800px;
+    margin-left: 650px;
     font-size: 85px;
+    width: 600px;
 }
 
 #sph1 {
     margin-left: 450px;
     font-size: 80px;
+}
+
+.home#container {
+    background-color:rgba(255, 106, 0, 0.605);
+    position: relative;
+    width: 1600px;
+    min-height: 100vh;
+    margin-left: 150px;
+    border-radius: 40px;
+    border: 10px solid rgba(177, 51, 9, 0.754);
+    
+    
+    
+}
+
+#linkh2,h1.home,#linkh1{
+    position: absolute;
+    margin: 0 auto;
+    
+}
+
+h1.home {
+       margin: 75px 500px;
+}
+
+#linkh1,#linkh2 {
+    border: 5px solid rgb(159, 99, 22);
+    border-radius: 35px;
+    font-size: 30px;
+    background-color: rgba(249, 184, 99, 0.793);
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+#linkh2 {
+    margin-top: 500px;
+    margin-left: 50px;
+}
+#linkh1 {
+    margin-top: 300px;
+    margin-left: 50px;
+
 }
