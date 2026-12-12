@@ -10,7 +10,9 @@ h1 {
     font-size: 80px;
 }
 
+/*---Homepage---*/
 .home#container {
+    box-sizing: border-box;
     background-color:rgba(255, 106, 0, 0.605);
     position: relative;
     width: 1600px;
@@ -31,6 +33,9 @@ h1 {
 
 h1.home {
        margin: 75px 500px;
+       font-family: 'Times New Roman', 'Arial Narrow', Arial, serif;
+       width: 600px;
+       font-size: 85px;
 }
 
 #linkh1,#linkh2 {
@@ -51,3 +56,52 @@ h1.home {
     margin-left: 50px;
 
 }
+
+/*---Breakfast platter page---*/
+#container.break {
+    position: relative;
+    width: 1600px;
+    height: 100vh;
+    margin-left: 150px;
+    margin-top: -50px;
+    background-color: rgba(236, 140, 44, 0.51);
+}
+ 
+
+h1.break {
+    font-family: 'Times New Roman', 'Arial Narrow', Arial, serif;
+    margin-left: 490px;
+    font-size: 85px;
+    width: 620px;
+    color: rgba(166, 77, 0, 0.881);
+    
+}
+
+#one {
+    margin-top: 60px;
+    margin-left: 20px;
+    font-size: 20px;
+    
+}
+
+#two {
+    margin-top: 60px;
+    margin-left: 20px;
+}
+
+#three {
+    margin-top: 60px;
+    margin-left: 20px;
+}
+
+#four {
+    margin-top: 60px;
+    margin-left: 20px;
+}
+
+#ll {
+    margin-top: 60px;
+    margin-left: 20px;
+}
+
+
