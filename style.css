@@ -61,10 +61,12 @@ h1.home {
 #container.break {
     position: relative;
     width: 1600px;
-    height: 100vh;
+    height: 100%;
     margin-left: 150px;
     margin-top: -50px;
     background-color: rgba(236, 140, 44, 0.51);
+    font-family: 'Times New Roman', 'Arial Narrow', Arial, serif;
+    font-size: 25px;
 }
  
 
@@ -81,27 +83,39 @@ h1.break {
     margin-top: 60px;
     margin-left: 20px;
     font-size: 20px;
-    
+    font-family: 'Times New Roman', 'Arial Narrow', Arial, serif;
+    font-size: 30px;
 }
 
 #two {
     margin-top: 60px;
     margin-left: 20px;
+    font-family: 'Times New Roman', 'Arial Narrow', Arial, serif;
 }
 
 #three {
     margin-top: 60px;
     margin-left: 20px;
+    font-family: 'Times New Roman', 'Arial Narrow', Arial, serif;
 }
 
 #four {
     margin-top: 60px;
     margin-left: 20px;
+    font-family: 'Times New Roman', 'Arial Narrow', Arial, serif;
 }
 
 #ll {
     margin-top: 60px;
     margin-left: 20px;
+    font-family: 'Times New Roman', 'Arial Narrow', Arial, serif;
+    padding-bottom: 20px;
 }
 
-
+span{
+   display: inline-block;
+   padding: 5px 7px;
+   border: 3px solid rgba(166, 77, 0, 0.881);
+   border-radius: 6px;
+   background-color: rgba(237, 152, 68, 0.611);
+}
